@@ -1,0 +1,15 @@
+file,kind,alarm_expected,pretrained_found,pretrained_max_conf,pretrained_correct,fine-tuned_found,fine-tuned_max_conf,fine-tuned_correct
+call_1.jpg,call,True,0,0.0,False,0,0.0,False
+call_2.jpg,call,True,1,0.29,True,0,0.0,False
+desk_1.jpg,desk,False,0,0.0,True,1,0.69,False
+desk_2 (1).jpg,desk,False,0,0.0,True,2,0.36,False
+desk_3 (1).jpg,desk,False,0,0.0,True,1,0.45,False
+desk_4.jpg,desk,False,0,0.0,True,1,0.46,False
+hold_1 (1).jpg,hold,True,1,0.32,True,0,0.0,False
+hold_2.jpg,hold,True,0,0.0,False,0,0.0,False
+hold_3 (1).jpg,hold,True,0,0.0,False,1,0.55,True
+hold_4 (1).jpg,hold,True,0,0.0,False,1,0.46,True
+none_1 (1).jpg,none,False,0,0.0,True,0,0.0,True
+none_2.jpg,none,False,0,0.0,True,0,0.0,True
+none_3.jpg,none,False,0,0.0,True,0,0.0,True
+none_4.jpg,none,False,0,0.0,True,0,0.0,True
