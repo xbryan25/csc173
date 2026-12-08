@@ -1,0 +1,7 @@
+final-project/CLAUDE.md
+final-project/.venv/
+final-project/app/face_landmarker.task
+final-project/**/events*.csv
+final-project/app/yolov8n.pt
+final-project/.ruff_cache
+final-project/app/__pycache__/
