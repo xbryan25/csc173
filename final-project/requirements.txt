@@ -1,7 +1,0 @@
-ultralytics==8.4.230
-mediapipe
-opencv-python
-torch
-torchvision
-numpy
-pillow
