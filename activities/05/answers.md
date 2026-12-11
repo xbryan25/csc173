@@ -114,7 +114,7 @@ Quiz question for Partner 1 (answer at the bottom of this file):
   
 - Station C (Teacher: Partner 1 | Listener: Partner 2):
   - Claim checked: The uncertainty gets turned into one number per action you take with Bellman's equation. Each possible outcome is weighted by its probability, and the agent picks the action with the highest Q. (Slide [18]) - ✅ - Initials: BMCA
-  - Quiz answer: The arrow in s₃ points to the left when s₆ is a cliff is ticked. - Right / Wrong
+  - Quiz answer: The arrow in s₃ points to the left when s₆ is a cliff is ticked. - Right
   
 - Station D (Teacher: Partner 2 | Listener: Partner 1):
   - Claim checked: Traditional RL's complexity grows exponentially as the number of possible states or actions increases; a screen of 84 x 84 grey pixels has 10^16992 possible states, more than the atoms in the observable universe (Slide [23]) - ✅ - Initials: MMMM
