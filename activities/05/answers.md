@@ -79,7 +79,7 @@ Summary (3 bullets):
 - Value iteration repeats that update until the values stop changing, and the arrows then show the best policy. On slide 19 it converged after about 15 sweeps. Turning s₆ into a cliff changed the best action in s₃ from Down to Left, because Q(s₃, Down) dropped to -8.37. The agent now takes a longer route that avoids the 10% risk of slipping into the cliff.
   
 Quiz question for Partner 2 (answer at the bottom of this file): 
-- On slide 19 with s₆ is a cliff ticked, which way does the arrow in s₃ point?
+- On slide 19 with *s₆ is a cliff* ticked, which way does the arrow in s₃ point?
 
 ## Station D (Partner 2)
 Explore: 
@@ -127,7 +127,7 @@ Quiz question for Partner 1 (answer at the bottom of this file):
 
 ## Exit ticket (each partner alone, no AI)
 Partner 1: 
-- E1. Agent, Environment, State, Action, and Reward. Rewards is the agent's learning signal.
+- E1. Agent, Environment, State, Action, and Reward. Rewards is the agent's learning signal
 - E2. Less than +8, 10 x 0.9^3 = 10 x 0.729 = 7.29 < 8
 - E3. This is because the agent avoid slipping of the edge.
 - E4. Because it does not fit since a Q-table has way much possible states that the Atari can handle.
@@ -142,4 +142,4 @@ Partner 2:
 - Station A: γ ≈ 0.836. On slide 8, the switch happens where 2 = 10·γ⁹. Below it the agent takes the snack, and above it the agent waits for the feast.
 - Station B: Yes - putting 100% probability (1.0) on a single action means the agent will always choose Left in state s_5 with zero randomness, making it behave identically to a deterministic policy π(Left | s_5).
 - Station C: Left. On slide 19 with the cliff on, Q(s₃, Left) = 4.666 is the highest, while Q(s₃, Down) = -8.370.
-- Station D: False (Slides 22–23) — Traditional Q-tables become impossible to store when state spaces are huge or high-dimensional (like 84 x 84 pixel screens), which is the exact reason Deep RL uses neural networks to approximate values instead.
+- Station D: False (Slides 22–23) — Traditional Q-tables become impossible to store when state spaces are huge or high-dimensional (like 84 x 84 pixel screens), which is the exact reason Deep RL uses neural networks to approximate values instead.
