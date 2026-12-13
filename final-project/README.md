@@ -31,6 +31,7 @@ Students study with a smartphone within arm's reach, and long sessions often end
   - [Conclusion](#conclusion)
   - [Installation](#installation)
   - [References](#references)
+  - [GitHub Pages](#github-pages)
 
 ## Introduction
 ### Problem Statement
@@ -239,3 +240,6 @@ pillow
 [10] Gao, J., Wang, T., Zhang, Y., Zhang, Y., Wang, C., Dong, A., and Wang, Z. "FPI-Det: A Face–Phone Interaction Dataset for Phone-Use Detection and Understanding," arXiv:2509.09111, 2025.  
 [11] Gupta, A., D'Cunha, A., Awasthi, K., and Balasubramanian, V. "DAiSEE: Towards User Engagement Recognition in the Wild," arXiv:1609.01885, 2016.  
 [12] University of North Texas. "Mobile Phone Detection in School Enviroments" [dataset], Roboflow Universe. https://universe.roboflow.com/university-of-north-texas-towap/mobile-phone-detection-in-school-enviroments (accessed Dec. 2026).
+
+## GitHub Pages
+View this project site: [https://xbryan25.github.io/csc173/final-project/](https://xbryan25.github.io/csc173/final-project/)
