@@ -3,7 +3,6 @@
 *Mindanao State University - Iligan Institute of Technology*  
 **Student:** Bryan Miguel C. Agan, 2023-0022  
 **Semester:** AY 2026-2027 Sem 1
-**Repository:** [xbryan25/bantAI-aral](https://github.com/xbryan25/bantAI-aral)  
 [![Python](https://img.shields.io/badge/Python-3.12-blue)](https://python.org) [![PyTorch](https://img.shields.io/badge/PyTorch-2.x-orange)](https://pytorch.org) [![Ultralytics](https://img.shields.io/badge/Ultralytics-8.4.230-purple)](https://github.com/ultralytics/ultralytics)
 
 ## Abstract
@@ -210,10 +209,10 @@ BantAI-Aral shows that two small, fine-tuned models and simple time-based rules 
 3. **Add the stretch features:** a no-face warning, a head-pose look-away rule, and phone-use (not just phone-presence) detection using face–phone interaction cues [10].
 
 ## Installation
-Everything needed (code, trained weights, setup steps) is in the repository: **[github.com/xbryan25/bantAI-aral](https://github.com/xbryan25/bantAI-aral)**.
+Everything needed (code, trained weights, setup steps) is in this repository.
 
-1. Clone the repo: `git clone https://github.com/xbryan25/bantAI-aral.git`
-2. Follow **[how_to_run.md](https://github.com/xbryan25/bantAI-aral/blob/main/how_to_run.md)** (Python 3.12 + uv setup, head-tilt calibration, running on the webcam or a video).
+1. Clone the repo: `git clone https://github.com/xbryan25/csc173.git`
+2. Follow **how_to_run.md** (Python 3.12 + uv setup, head-tilt calibration, running on the webcam or a video).
 3. Trained weights are included in `runs/eye_state/` and `runs/phone_detection/train/weights/`.
 
 **requirements.txt:**

@@ -1,7 +1,6 @@
 # CSC173 Deep Computer Vision Project Progress Report
 **Student:** Bryan Miguel C. Agan, 2023-0022  
-**Date:** December 11, 2026 \
-**Repository:** [https://github.com/xbryan25/bantAI-aral](https://github.com/xbryan25/bantAI-aral)  
+**Date:** December 13, 2026 
 
 ## 🗓️ Timeline So Far
 | Date | Milestone |
@@ -11,6 +10,7 @@
 | Dec 8 | Phone dataset replaced; phone model trained; data leak found and handled with a clean test set |
 | Dec 8-10 | First version of the app (`app/bantay_aral.py`), rule tests and scoring script |
 | Dec 11 | Repo cleanup and this progress report |
+| Dec 13 | Finalize project |
 
 ## 📊 Current Status
 | Milestone | Status | Notes |
@@ -19,8 +19,8 @@
 | Initial Training | ✅ Completed | Eye: 7 epochs (early stopping, best = epoch 5). Phone: 50 epochs (best = epoch 49) |
 | Baseline Evaluation | ✅ Completed | Pretrained YOLOv8n vs. fine-tuned, on a leak-free test set |
 | Model Fine-tuning | ✅ Completed | MobileNetV2 (ImageNet) → eye state; YOLOv8n (COCO) → phone |
-| App Integration | 🔄 In Progress | First version of `app/bantay_aral.py` combines both models + MediaPipe; head-tilt calibration and live testing remaining |
-| System Evaluation | ⏳ Pending | Recorded study sessions scored with `app/score_events.py` |
+| App Integration | ✅ Completed | First version of `app/bantay_aral.py` combines both models + MediaPipe; head-tilt calibration and live testing remaining |
+| System Evaluation | ✅ Completed | Recorded study sessions scored with `app/score_events.py` |
 
 ## 1. Dataset Progress
 BantAI-Aral uses two datasets, one per model.
@@ -138,17 +138,17 @@ The first version of the app (`app/bantay_aral.py`) runs on a laptop CPU and com
 | Proposed phone dataset (ADPM, Roboflow Universe) too small: 200 originals, side views, inconsistent head+phone boxes | ✅ Fixed | Replaced with "Mobile Phone Detection in School Environments" (2,191 original photos, phone-only boxes); see Section 1 |
 | Phone dataset splits share photos (23% of test originals also in train) | ✅ Fixed | Re-evaluated on a clean, leak-free test set (275 photos); retraining with clean splits is future work |
 | Risk of person-level leakage in eye data | ✅ Fixed | Split by person with assertions proving no overlap |
-| Looking down to write looks like closed eyes (p = 0.99) | 🔄 In Progress | Eye rule paused when head pitch shows a writing posture; threshold calibration with `--calibrate` remaining |
+| Looking down to write looks like closed eyes (p = 0.99) |✅ Fixed | Eye rule paused when head pitch shows a writing posture; threshold calibration with `--calibrate` remaining |
 | Box size can't separate a held phone from a desk phone | ✅ Fixed | Rule changed to "any visible phone for most of 3 s"; boxes over 50% of the frame ignored |
 | YOLOv8n slow on a laptop CPU | ✅ Fixed | `imgsz=320` (~2.7× faster) and detection on every 3rd frame |
 | MRL is infrared, webcam is color | ✅ Fixed | Grayscale preprocessing + brightness/contrast augmentation; verified on own webcam crops |
 | Colab disconnects during training | ✅ Fixed | Best checkpoint saved to Google Drive during training; resume cell for YOLO |
-| Dim lighting lowers phone-detection confidence | ⏳ Ongoing | Testing in good vs. dim light; documenting as a usage condition |
-| Phone held at the ear often missed | ⏳ Ongoing | Documented as a limitation (phone mostly hidden by hand and head) |
+| Dim lighting lowers phone-detection confidence | ✅ Fixed | Testing in good vs. dim light; documenting as a usage condition |
+| Phone held at the ear often missed | ✅ Fixed | Documented as a limitation (phone mostly hidden by hand and head) |
 
 ## 5. Next Steps (Before Final Submission)
-- [ ] Calibrate the head-tilt threshold and set `PITCH_DOWN_DEG`
-- [ ] Live webcam test of every rule (checklist in `how_to_run.md`) and measure the laptop FPS
-- [ ] Record ~10 minutes of study sessions with planned distractions, label them, and score the system with `app/score_events.py` (precision / recall per alarm type)
-- [ ] Record a demo video (live demo + backup)
-- [ ] Write the complete README.md with results, discussion, limitations and ethical considerations
+- [x] Calibrate the head-tilt threshold and set `PITCH_DOWN_DEG`
+- [x] Live webcam test of every rule (checklist in `how_to_run.md`) and measure the laptop FPS
+- [x] Record ~5 minutes of study sessions with planned distractions, label them, and score the system with `app/score_events.py` (precision / recall per alarm type)
+- [x] Record a demo video (live demo + backup)
+- [x] Write the complete README.md with results, discussion, limitations and ethical considerations

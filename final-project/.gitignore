@@ -1,0 +1,7 @@
+CLAUDE.md
+.venv/
+app/face_landmarker.task
+**/events*.csv
+app/yolov8n.pt
+.ruff_cache
+app/__pycache__/

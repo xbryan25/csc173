@@ -1,0 +1,11 @@
+{
+  "evaluated_on": "test set (unseen people)",
+  "n_images": 12469,
+  "accuracy": 0.9883711604779855,
+  "f1_macro": 0.9883646918928415,
+  "precision_closed": 0.994169555625591,
+  "recall_closed": 0.9831697054698457,
+  "precision_open": 0.9823615874571289,
+  "recall_open": 0.9938863185723728,
+  "best_val_f1": 0.9918306750431818
+}
