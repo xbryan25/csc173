@@ -174,7 +174,7 @@ A 5-minute scripted session was recorded with the laptop webcam (4 phone events,
 | Ignore desk phones with a box-size rule | Dropped: held and desk phone sizes overlap; any visible phone now counts | 🔄 Changed |
 | Head tilt from landmark positions | Implemented with the face transformation matrix (head pitch) | 🔄 Changed method |
 
-### Dem
+### Demo
 ![Detection Demo](images/demo.gif) \
 [Full presentation video: [link](https://drive.google.com/file/d/1DkaJYLs0RYYvICW5KHF2dXmSRAJ3nGsK/view?usp=sharing)]
 
